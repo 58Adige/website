@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Ibrahim Ipek, CV</title><style>
+@font-face{font-family:S;src:url(../assets/sofia-sans-latin-ext-wght-normal.woff2);font-weight:1 1000;unicode-range:U+0100-02BA,U+1E00-1E9F}
+@font-face{font-family:S;src:url(../assets/sofia-sans-latin-wght-normal.woff2);font-weight:1 1000;unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:X;src:url(../assets/sofia-sans-extra-condensed-latin-wght-normal.woff2);font-weight:1 1000}
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{width:210mm;height:296.5mm;font:400 9.6pt/1.4 S,sans-serif;color:#24161a;background:#fff;overflow:hidden}
+a{color:inherit;text-decoration:none}
+header{display:grid;grid-template-columns:52mm 1fr;height:60mm;background:#dde1e0;overflow:hidden}
+header img{width:52mm;height:60mm;object-fit:cover;object-position:50% 50%}
+header>div{padding:9mm 14mm 0 10mm}
+h1{font:850 50pt/.85 X;color:#5a1427;letter-spacing:-.01em}
+header p{font-size:11.5pt;line-height:1.35;margin-top:4mm;max-width:112mm}
+header .c{font-size:9.6pt;font-weight:600;color:#5a1427;margin-top:3.5mm;display:flex;flex-wrap:wrap;gap:0 5mm;max-width:none}
+main{display:grid;grid-template-columns:1fr 56mm;gap:0 10mm;padding:9mm 14mm 0}
+h2{font:850 21pt/1 X;color:#5a1427;margin-bottom:2.5mm}
+section+section{margin-top:7mm}
+h3{font-size:11.5pt;font-weight:750;line-height:1.25}
+.s{color:#5b5054;font-size:9pt}
+.it+.it{margin-top:5mm}
+.it p:not(.s){margin-top:1.2mm}
+ul{list-style:none;margin-top:1.4mm}
+.it li{padding-left:3.6mm;position:relative;margin-top:1mm}
+.it li::before{content:"";position:absolute;left:0;top:1.7mm;width:1.5mm;height:1.5mm;background:var(--c)}
+.k p+p{margin-top:1.6mm}.k b{display:block;font-weight:700}
+</style></head><body>
+<header><img src="../assets/cv-photo.jpg" alt=""><div><h1>Ibrahim Ipek</h1>
+<p>Computer engineering student. I build online games and web backends, and I run the Linux servers they live on.</p>
+<p class="c"><a href="mailto:ibrahim58ipek@gmail.com">ibrahim58ipek@gmail.com</a><a href="https://ibrahimipek.dev/">ibrahimipek.dev</a><a href="https://github.com/58Adige">github.com/58Adige</a><a href="https://www.linkedin.com/in/ibrahim-ipek-b44bb32b8/">linkedin.com/in/ibrahim-ipek-b44bb32b8</a></p></div></header>
+<main><div>
+<section><h2>Projects</h2>
+<div class="it" style="--c:#3f9a2b"><h3>Townyguys</h3><p class="s">Online farming game for Android and iOS. October 2026 to now<br>Unity, C#, TypeScript, Nakama, PostgreSQL, Docker</p>
+<p>Players farm, trade, fish and meet in a shared town square. I write both the Unity client and the game server. It is in testing on phones, with a store release planned for 2027.</p>
+<ul><li>Game outcomes are decided on the server. In fishing, the phone only reports when the player pulled, and the server checks the timing before it gives out a fish.</li>
+<li>Every change to a trade offer clears both acceptances, so an item cannot be swapped at the last second.</li>
+<li>Scripted tests play against the real server and cover trading, inventory, clans and multiplayer movement.</li>
+<li>I set up and maintain the live server: Docker, nginx, rate limits, backups and forced client updates.</li></ul></div>
+<div class="it" style="--c:#d9a514"><h3>CapyCara Network</h3><p class="s">Minecraft server network and its website. 2026 to now<br>C#, ASP.NET Core, Java, MariaDB, Linux</p>
+<p>A live multiplayer network that I run end to end: the machines, custom server plugins, and a website where players register, spend credits and get support.</p>
+<ul><li>Built the ASP.NET Core API behind the site: accounts shared with the game, a credit store, support tickets and a moderation panel.</li>
+<li>Players’ credits kept coming back after they were spent, because the site and a game plugin were overwriting each other. I moved balances into a single ledger that both sides change with atomic updates.</li>
+<li>Traced server freezes to one crashing game mode that had restarted 414 times and used up the memory, then to an undersized database cache.</li></ul></div></section>
+<section><h2>Work</h2><div class="it"><h3>Mauser Packaging Solutions</h3><p class="s">Sheet metal worker, July to August 2023</p>
+<p>Worked on the production line, then helped the office: collected production records from machine operators, analysed them in Excel and kept stock and shipment data up to date in the company database.</p></div></section>
+</div><div>
+<section><h2>Education</h2><div class="it"><h3>Hochschule Schmalkalden, Germany</h3><p class="s">Erasmus+ exchange, winter semester 2026/27</p><p>Machine Learning, Computer Vision, Digital Signal Processing, LabVIEW, German</p></div>
+<div class="it"><h3>Zonguldak Bülent Ecevit University, Türkiye</h3><p class="s">B.Sc. Computer Engineering, September 2023 to now</p></div></section>
+<section class="k"><h2>Skills</h2><p><b>Programming</b>C#, TypeScript, JavaScript, Java, C++, C, PHP</p><p><b>Web and games</b>ASP.NET Core, React, Next.js, React Native, Unity, Nakama</p><p><b>Data</b>PostgreSQL, MariaDB, MySQL, SQL Server</p><p><b>Servers</b>Linux, nginx, Docker, systemd, Cloudflare, Git</p><p><b>Spoken</b>Turkish (native), English (B2), German (beginner)</p></section>
+<section class="k"><h2>Certificates</h2><p><b>Cisco Networking Academy</b>Network Technician Career Path<br>Introduction to Cybersecurity</p><p><b>BTK Academy</b>ASP.NET Core Web API<br>Modern Web Development with React<br>C# Programming, Beginner to Advanced</p></section>
+</div></main></body></html>
